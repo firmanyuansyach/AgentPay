@@ -167,15 +167,24 @@ on gasless checkout. See the starter kit README for the full Vercel table.
 
 ## On-chain proof
 
-> Fill in after the real-testnet run (the fork run is proven locally; the
-> testnet run needs faucet funds — see "Funding" below).
+**Real Aevum testnet (chain 44005), verified 2026-12-10 ~11:00 WIB.**
+Deploy tx
+[`0x875c3862acae0cbde3e7b819c7f90deeea40acfd4d9f0e3f60aac634f3102f7b`](https://explorer-test.qday.info/tx/0x875c3862acae0cbde3e7b819c7f90deeea40acfd4d9f0e3f60aac634f3102f7b)
+(block 5334100, status success). The agent paid 5 invoices totalling
+**4.75 tUSD8**; the merchant received exactly 4.75 tUSD8, the Checkout
+contract holds 0, and the agent kept 0.25 tUSD8. inv-006 (7.50 tUSD8) was
+correctly skipped — it exceeds the 5 tUSD8 per-payment cap.
 
 | Item | Address / link |
 |---|---|
-| Checkout (AgentPay) on Aevum testnet | _(deployed address)_ |
-| Agent wallet | `0x4A36de4D32fDAC29f7C0DAC8aDe33Fe6A5Ef7c77` |
-| Merchant | `0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba` |
-| Payment txs (explorer) | _(links after the testnet run)_ |
+| Checkout (AgentPay) on Aevum testnet | [`0xDfcDf358B6Fb7f700502b5C7247385eAF545C56A`](https://explorer-test.qday.info/address/0xDfcDf358B6Fb7f700502b5C7247385eAF545C56A) |
+| Agent wallet | [`0x4A36de4D32fDAC29f7C0DAC8aDe33Fe6A5Ef7c77`](https://explorer-test.qday.info/address/0x4A36de4D32fDAC29f7C0DAC8aDe33Fe6A5Ef7c77) |
+| Merchant | [`0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba`](https://explorer-test.qday.info/address/0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba) |
+| inv-001 — 1.00 tUSD8 (API credits) | [`0x5238325d29ac66e9d3230ecbc58876d3d3447339020fae52a8752937c31ea1c1`](https://explorer-test.qday.info/tx/0x5238325d29ac66e9d3230ecbc58876d3d3447339020fae52a8752937c31ea1c1) (block 5334129) |
+| inv-002 — 1.50 tUSD8 (Cloud storage) | [`0xd10e4db51e7ab1936c1196aad1deadbeee1cdc89a969352b8857d1fb5b62253d`](https://explorer-test.qday.info/tx/0xd10e4db51e7ab1936c1196aad1deadbeee1cdc89a969352b8857d1fb5b62253d) (block 5334135) |
+| inv-003 — 0.75 tUSD8 (Compute) | [`0x3ca379e009f9576fa4281fb28b4a654cfbcdcf5521cdd4ff9e10fdf09317dd8a`](https://explorer-test.qday.info/tx/0x3ca379e009f9576fa4281fb28b4a654cfbcdcf5521cdd4ff9e10fdf09317dd8a) (block 5334142) |
+| inv-004 — 0.50 tUSD8 (Market data feed) | [`0x65a28c3668b79710ff343fc61a5f1f1ea6891b558ddaaeef13d0765c58e6c336`](https://explorer-test.qday.info/tx/0x65a28c3668b79710ff343fc61a5f1f1ea6891b558ddaaeef13d0765c58e6c336) (block 5334152) |
+| inv-005 — 1.00 tUSD8 (AI inference) | [`0x29c4211bbb05f35d2d36cf3bbeb85aff61d009064ba4def6355056c8fdd8d8ce`](https://explorer-test.qday.info/tx/0x29c4211bbb05f35d2d36cf3bbeb85aff61d009064ba4def6355056c8fdd8d8ce) (block 5334160) |
 
 Local fork proof (chain 440050): the agent paid inv-001…inv-005
 (4.75 tUSD8 total) and skipped inv-006 (7.50 tUSD8, over cap). Merchant
