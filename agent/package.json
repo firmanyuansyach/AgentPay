@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@aevum-kit/aevum": "workspace:*",
+    "viem": "2.57.12"
+  },
+  "description": "AgentPay: an autonomous payment agent that pays invoices in tUSD8 on QDay Aevum testnet, under a transparent spending policy.",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
+  },
+  "license": "MIT",
+  "name": "agentpay-agent",
+  "private": true,
+  "scripts": {
+    "status": "tsx --env-file-if-exists=.env src/cli.ts status",
+    "typecheck": "tsc --noEmit",
+    "watch": "tsx --env-file-if-exists=.env src/cli.ts watch",
+    "start": "tsx --env-file-if-exists=.env src/cli.ts run"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "exports": {
+    ".": "./src/agent.ts"
+  }
+}

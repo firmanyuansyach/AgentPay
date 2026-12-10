@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+dist
+*.local
+.env
+.env.local
+.secrets
+agent/data/state.json
+agent/data/audit.jsonl
+contracts/broadcast
+contracts/cache
+contracts/out
+.DS_Store

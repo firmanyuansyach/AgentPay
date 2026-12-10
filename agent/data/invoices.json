@@ -1,0 +1,56 @@
+[
+  {
+    "amount": "1.00",
+    "dueAt": "2026-12-10T00:00:00.000Z",
+    "id": "inv-001",
+    "merchant": "0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba",
+    "provider": "Aevum Services",
+    "service": "API credits \u2014 1,000 calls",
+    "status": "pending"
+  },
+  {
+    "amount": "1.50",
+    "dueAt": "2026-12-10T00:00:00.000Z",
+    "id": "inv-002",
+    "merchant": "0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba",
+    "provider": "Aevum Services",
+    "service": "Cloud storage \u2014 10 GB / month",
+    "status": "pending"
+  },
+  {
+    "amount": "0.75",
+    "dueAt": "2026-12-10T00:00:00.000Z",
+    "id": "inv-003",
+    "merchant": "0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba",
+    "provider": "Aevum Services",
+    "service": "Compute \u2014 1 vCPU-hour",
+    "status": "pending"
+  },
+  {
+    "amount": "0.50",
+    "dueAt": "2026-12-10T00:00:00.000Z",
+    "id": "inv-004",
+    "merchant": "0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba",
+    "provider": "Aevum Services",
+    "service": "Market data feed \u2014 daily snapshot",
+    "status": "pending"
+  },
+  {
+    "amount": "1.00",
+    "dueAt": "2026-12-10T00:00:00.000Z",
+    "id": "inv-005",
+    "merchant": "0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba",
+    "provider": "Aevum Services",
+    "service": "AI inference \u2014 100 requests",
+    "status": "pending"
+  },
+  {
+    "amount": "7.50",
+    "dueAt": "2026-12-10T00:00:00.000Z",
+    "id": "inv-006",
+    "merchant": "0x764af90636dB4E67EAB4D70f7BB932D0faF4E4Ba",
+    "provider": "Aevum Services",
+    "service": "Premium support \u2014 priority queue",
+    "status": "pending"
+  }
+]
